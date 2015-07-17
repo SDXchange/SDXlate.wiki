@@ -7,4 +7,4 @@ SDXchange is an open source project devoted to enabling exchange of XMILE-coded 
 * the creation and publication of tools that directly manipulate Xmile (for example model refactoring tools); and
 * the creation and publication of embeddable Xmile components that make it easier for developers and experimenters to use Xmile models in their own projects. 
 
-
+This wiki has information for end-users, contributors, and developers. Select the appropriate link from the sidebar to learn more. 
