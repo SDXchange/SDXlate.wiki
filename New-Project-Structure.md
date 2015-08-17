@@ -35,8 +35,10 @@ documentation which is automatically published on the sdXchange GitHub pages sit
 
 Our project has a continuous integration based on Jenkins CI which is deployed 
 at http://dev.i-perl.ru/jenkins and at this moment consists of two jobs:
+
 1. **sdXchange_build** - this job performs compilation and building of all modules 
 and applications available in the repo.
+
 2. **sdXchange_publishModulesDoc** - this job collects all the available modules documentation,
 put it together in a single markdown page and publish it to the sdXchange on the GitHub pages site 
 here [http://sdxchange.github.io/SDXlate/modules.html]
